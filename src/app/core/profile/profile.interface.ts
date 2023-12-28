@@ -4,4 +4,5 @@ export interface Profile {
     image: string;
     linkedin: string;
     aboutMe: string;
+    shortAboutMe: string;
 }

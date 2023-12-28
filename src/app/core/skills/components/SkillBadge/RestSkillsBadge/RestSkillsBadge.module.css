@@ -1,0 +1,10 @@
+.container {
+    cursor: pointer;
+    user-select: none;
+}
+
+.tooltipContent {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
+}

@@ -1,0 +1,28 @@
+import React from 'react';
+
+import styles from './Freelances.module.css';
+import {SectionTitle} from "@/app/components/SectionTitle/SectionTitle";
+import {jobs} from "@/app/core/jobs/jobs";
+import {Card} from "@/shared/components/Card/Card";
+import {JobTimelineElement} from "@/app/sections/Timeline/JobTimelineElement/JobTimelineElement";
+
+export interface FreelancesProps {
+    "data-testid"?: string;
+}
+
+const freelances = jobs.filter(j => j.type === 'freelance');
+
+export const Freelances = ({...props}:FreelancesProps) => {
+    return (<div data-testid={"freelances"}
+        className={styles.container}
+        {...props}>
+        <SectionTitle>Freelances</SectionTitle>
+        <div className={styles.cards}>
+            {freelances.map((job) => (
+                <Card key={job.id}>
+                    <JobTimelineElement job={job}/>
+                </Card>
+            ))}
+        </div>
+    </div>)
+};

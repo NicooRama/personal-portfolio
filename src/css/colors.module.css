@@ -1,0 +1,27 @@
+.foregroundPrimaryNormal {
+    color: var(--color-primary-normal);
+}
+
+.foregroundPrimaryDark {
+    color: var(--color-primary-dark);
+}
+
+.foregroundPrimaryDarken {
+    color: var(--color-primary-darken);
+}
+
+.foregroundPrimaryDarkest {
+    color: var(--color-primary-darkest);
+}
+
+.foregroundGrayDarkest {
+    color: var(--color-gray-darkest);
+}
+
+.foregroundGrayDarken {
+    color: var(--color-gray-darken);
+}
+
+.foregroundGrayDark {
+    color: var(--color-gray-dark);
+}

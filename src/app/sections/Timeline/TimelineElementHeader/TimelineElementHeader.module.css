@@ -1,0 +1,16 @@
+.header {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-direction: row;
+}
+
+.header img {
+    border-radius: var(--radius-xs);
+    align-self: center;
+}
+
+.headerTitle {
+    display: flex;
+    gap: var(--spacing-xxs);
+    flex-direction: column;
+}

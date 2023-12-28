@@ -1,6 +1,6 @@
 export interface Skill {
     id: string;
     name: string;
-    image: string | any;
+    image?: string | any;
     weight: number;
 }

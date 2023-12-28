@@ -4,7 +4,11 @@ import {Project} from "@/app/core/project/project.interface";
 export interface Job {
     id: string;
     position: string;
-    company: string;
+    company: {
+        name: string;
+        logo?: string;
+        url?: string;
+    };
     description: string;
     type: 'full-time' | 'part-time' | 'contract' | 'freelance';
     startDate: Date;

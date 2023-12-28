@@ -5,6 +5,6 @@ export interface Project {
     name: string;
     description: string;
     skills: string[];
-    url: string;
-    repository: string;
+    url?: string;
+    repository?: string;
 }

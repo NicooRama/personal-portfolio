@@ -7,6 +7,12 @@ export const skills: Map<string, Skill> = new Map<string, Skill>([
         image: require('./assets/react.png'),
         weight: 1,
     }],
+    ['react-native', {
+        id: 'react-native',
+        name: 'React Native',
+        image: require('./assets/react.png'),
+        weight: 1,
+    }],
     ['js', {
         id: 'js',
         name: 'JavaScript',
@@ -31,6 +37,12 @@ export const skills: Map<string, Skill> = new Map<string, Skill>([
         image: require('./assets/mongodb.png'),
         weight: 5,
     }],
+    ['docker', {
+        id: 'docker',
+        name: 'Docker',
+        image: require('./assets/mongodb.png'),
+        weight: 5,
+    }],
     ['next', {
         id: 'next',
         name: 'Next.js',
@@ -40,7 +52,7 @@ export const skills: Map<string, Skill> = new Map<string, Skill>([
     ['node', {
         id: 'node',
         name: 'Node.js',
-        image: require('./assets/node.png'),
+        image: require('./assets/node.svg'),
         weight: 7,
     }],
     ['typescript', {
@@ -48,5 +60,15 @@ export const skills: Map<string, Skill> = new Map<string, Skill>([
         name: 'TypeScript',
         image: require('./assets/typescript.png'),
         weight: 8,
-    }]
+    }],
+    ['sql', {
+        id: 'sql',
+        name: 'SQL',
+        weight: 8,
+    }],
+    ['python', {
+        id: 'python',
+        name: 'Python',
+        weight: 8,
+    }],
 ]);

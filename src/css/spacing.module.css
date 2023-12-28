@@ -1,0 +1,20 @@
+.marginBottomXxs {
+    margin-bottom: var(--spacing-xxs);
+}
+
+.marginBottomXs {
+    margin-bottom: var(--spacing-xs);
+}
+
+.marginBottomSm {
+    margin-bottom: var(--spacing-sm);
+}
+
+.marginBottomMd {
+    margin-bottom: var(--spacing-md);
+}
+
+.marginBottomLg {
+    margin-bottom: var(--spacing-lg);
+}
+

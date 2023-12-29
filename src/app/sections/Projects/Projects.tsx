@@ -10,14 +10,15 @@ export interface ProjectsProps {
 }
 
 export const Projects = ({...props}:ProjectsProps) => {
-    return (<div data-testid={"projects"}
+    return (<section data-testid={"projects"}
         className={styles.container}
+                     id={'projects'}
         {...props}>
-        <SectionTitle>My Projects</SectionTitle>
+        <SectionTitle>My Personal Projects</SectionTitle>
         <div className={styles.cards}>
             {
                 projects.map(p => <ProjectCard project={p} key={p.id} />)
             }
         </div>
-    </div>)
+    </section>)
 };

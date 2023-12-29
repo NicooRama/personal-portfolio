@@ -12,10 +12,11 @@ export interface FreelancesProps {
 
 const freelances = jobs.filter(j => j.type === 'freelance');
 
-export const Freelances = ({...props}:FreelancesProps) => {
-    return (<div data-testid={"freelances"}
-        className={styles.container}
-        {...props}>
+export const Freelances = ({...props}: FreelancesProps) => {
+    return (<section data-testid={"freelances"}
+                 className={styles.container}
+                 id={'freelances'}
+                 {...props}>
         <SectionTitle>Freelances</SectionTitle>
         <div className={styles.cards}>
             {freelances.map((job) => (
@@ -24,5 +25,5 @@ export const Freelances = ({...props}:FreelancesProps) => {
                 </Card>
             ))}
         </div>
-    </div>)
+    </section>)
 };

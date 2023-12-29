@@ -37,7 +37,7 @@ const timelineItemMap = new Map<string, any>([
 
 export const Timeline = () => {
     return (
-        <div className={styles.container}>
+        <section className={styles.container} id={'experience'}>
            <SectionTitle>Working Experience</SectionTitle>
             <VerticalTimeline animate={true} lineColor={'white'} className={styles.timeline}>
                 {
@@ -62,6 +62,6 @@ export const Timeline = () => {
                     })
                 }
             </VerticalTimeline>
-        </div>
+        </section>
     )
 };

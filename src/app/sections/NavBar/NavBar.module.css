@@ -1,0 +1,83 @@
+.container {
+    padding: var(--spacing-md) 0;
+    /*border-bottom: 1px solid var(--color-primary-darken);*/
+    position: fixed;
+    background-color: var(--color-gray-light);
+    z-index: 1;
+    width: 100%;
+    box-shadow: 0 4px 10px -4px #8080805c;
+}
+
+.dummy {
+    height: 60px;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-lg);
+    justify-content: center;
+    overflow: hidden;
+}
+
+/*.link {*/
+/*    all: unset;*/
+/*    text-transform: uppercase;*/
+/*    color: var(--color-primary-normal);*/
+/*    cursor: pointer;*/
+/*    font-size: var(--font-size-sm);*/
+/*    transition-duration: 0.2s;*/
+/*    padding-bottom: var(--spacing-xxs);*/
+/*    border-bottom: 1px solid transparent;*/
+/*}*/
+
+.link {
+    all: unset;
+    /*text-transform: uppercase;*/
+    cursor: pointer;
+}
+
+.link div {
+    padding: var(--spacing-xxs) 0;
+    color: var(--color-primary-darken);
+}
+
+.link:after {
+    content: '';
+    display: block;
+    margin: auto;
+    height: 1px;
+    width: 0px;
+    background: transparent;
+    transition: width .5s ease, background-color .5s ease;
+}
+
+.link:hover:after {
+    width: 100%;
+    background: var(--color-primary-darken);
+}
+
+.link.active {
+}
+
+@keyframes slideIn {
+    from {
+        max-height: 0;
+        opacity: 0;
+    }
+    to {
+        max-height: 760px; /* Ajusta la altura máxima según tus necesidades */
+        opacity: 1;
+    }
+}
+
+@keyframes slideOut {
+    from {
+        max-height: 760px; /* Ajusta la altura máxima según tus necesidades */
+        opacity: 1;
+    }
+    to {
+        max-height: 0;
+        opacity: 0;
+    }
+}

@@ -6,16 +6,17 @@ import spacing from "@/css/spacing.module.css";
 import {profile} from "@/app/core/profile/profile";
 
 export const Presentation = () => {
-    return (<div>
+    return (<section id={'about-me'}>
         <Text as={'h1'}
               align={'center'}
               size={'x3'}
               weight={'semiBold'}
               className={`${colors.foregroundPrimaryDarken}
                         ${spacing.marginBottomLg}
+                        ${spacing.marginTopLg}
                       `}
         >
-            Hi, I'm Nicolás Rama, a Developer from Argentina.
+            Hi, I'm Nicolas Rama, a Developer from Argentina.
         </Text>
         <Text align={'center'}
               as={'p'}
@@ -24,5 +25,5 @@ export const Presentation = () => {
         >
             {profile.shortAboutMe}
         </Text>
-    </div>)
+    </section>)
 };

@@ -18,3 +18,27 @@
     margin-bottom: var(--spacing-lg);
 }
 
+.marginTopXxs {
+    margin-top: var(--spacing-xxs);
+}
+
+.marginTopXs {
+    margin-top: var(--spacing-xs);
+}
+
+.marginTopSm {
+    margin-top: var(--spacing-sm);
+}
+
+.marginTopMd {
+    margin-top: var(--spacing-md);
+}
+
+.marginTopLg {
+    margin-top: var(--spacing-lg);
+}
+
+.paddingTopLg {
+    padding-top: var(--spacing-lg);
+}
+

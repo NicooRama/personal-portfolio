@@ -7,4 +7,5 @@ export interface Project {
     skills: string[];
     url?: string;
     repository?: string;
+    show?: boolean;
 }

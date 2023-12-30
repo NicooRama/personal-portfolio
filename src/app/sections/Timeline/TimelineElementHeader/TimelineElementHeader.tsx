@@ -1,3 +1,4 @@
+'use client'
 import React from 'react';
 
 import styles from './TimelineElementHeader.module.css';
@@ -19,7 +20,11 @@ export const TimelineElementHeader = ({
                                           ...props
                                       }: TimelineElementHeaderProps) => {
     return (<div className={styles.header}>
-        <Image src={logo} alt={title} width={50} {...props}/>
+        <Image src={require(`../../../../../public/${logo}`)}
+               alt={title}
+               width={50}
+               {...props}
+        />
         <div className={styles.headerTitle}>
             <CardTitle>{title}</CardTitle>
             <Text as={'h4'}

@@ -6,7 +6,7 @@ export const jobs: Job[] = [
         position: 'Sr Front-end Developer',
         company: {
             name: 'PRO Internacional',
-            logo: require('./assets/pro.jpg'),
+            logo: 'jobs/pro.jpg',
         },
         description: 'Developer of the company\'s main front-ends.' +
             ' Promote good development and process practices within the company, such as unit tests, component libraries, code quality, pipeline structure, etc. ' +
@@ -22,7 +22,7 @@ export const jobs: Job[] = [
         position: 'Sr Front-end Developer',
         company: {
             name: 'PedidosYa',
-            logo: require('./assets/pedidosya.jpg'),
+            logo: 'jobs/pedidosya.jpg',
         },
         description: 'Development of the company\'s main webview application. Technical frontend lead. Advocate fortechnical qualityand robust software. Co-interviewer in hiring process. Coordination and execution of deployments to production. Participation in cross-company technical meetings.',
         type: 'full-time',
@@ -36,7 +36,7 @@ export const jobs: Job[] = [
         position: 'Team Leader',
         company: {
             name: '123Seguro',
-            logo: require('./assets/123seguro.jpg'),
+            logo: 'jobs/123seguro.jpg',
         },
         description: 'Participation in architecture meetings alongside other leaders of the area. Performance evaluations. Priority setting. Planning and management of team tasks. Coordination and execution of deployments to production.',
         type: 'full-time',
@@ -50,7 +50,7 @@ export const jobs: Job[] = [
         position: 'Full-stack Developer',
         company: {
             name: '123Seguro',
-            logo: require('./assets/123seguro.jpg'),
+            logo: 'jobs/123seguro.jpg',
         },
         description: 'Development of web applications, in front-end, and back-end, using mainly React and Node. Design and development of core APIs of the company as technical referrer.',
         type: 'full-time',
@@ -64,7 +64,7 @@ export const jobs: Job[] = [
         position: 'Full-stack Developer',
         company: {
             name: 'Certant',
-            logo: require('./assets/certant.jpg'),
+            logo: 'jobs/certant.jpg',
         },
         description: '',
         type: 'full-time',
@@ -80,7 +80,7 @@ export const jobs: Job[] = [
         position: 'Front-end Developer',
         company: {
             name: 'Summa Sports',
-            logo: require('./assets/summa.png'),
+            logo: 'jobs/summa.png',
         },
         description: '',
         type: 'freelance',
@@ -94,7 +94,7 @@ export const jobs: Job[] = [
         position: 'Front-end Developer',
         company: {
             name: 'Indigo',
-            logo: require('./assets/indigo.jpg'),
+            logo: 'jobs/indigo.jpg',
         },
         description: '',
         type: 'freelance',
@@ -108,7 +108,7 @@ export const jobs: Job[] = [
         position: 'Full-stack Developer',
         company: {
             name: 'Guayerd',
-            logo: require('./assets/guayerd.jpg'),
+            logo: 'jobs/guayerd.jpg',
         },
         description: '',
         type: 'freelance',

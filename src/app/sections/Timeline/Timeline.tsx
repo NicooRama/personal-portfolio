@@ -38,7 +38,7 @@ const timelineItemMap = new Map<string, any>([
 export const Timeline = () => {
     return (
         <section className={styles.container} id={'experience'}>
-           <SectionTitle>Working Experience</SectionTitle>
+           <SectionTitle>Professional Experience</SectionTitle>
             <VerticalTimeline animate={true} lineColor={'white'} className={styles.timeline}>
                 {
                     timeline.map((timelineItem, index) => {

@@ -5,6 +5,7 @@ import {SectionTitle} from "@/app/components/SectionTitle/SectionTitle";
 import {jobs} from "@/app/core/jobs/jobs";
 import {Card} from "@/shared/components/Card/Card";
 import {JobTimelineElement} from "@/app/sections/Timeline/JobTimelineElement/JobTimelineElement";
+import {CardsContainer} from "@/app/components/CardsContainer/CardsContainer";
 
 export interface FreelancesProps {
     "data-testid"?: string;
@@ -18,12 +19,12 @@ export const Freelances = ({...props}: FreelancesProps) => {
                  id={'freelances'}
                  {...props}>
         <SectionTitle>Freelances</SectionTitle>
-        <div className={styles.cards}>
+        <CardsContainer>
             {freelances.map((job) => (
                 <Card key={job.id}>
                     <JobTimelineElement job={job}/>
                 </Card>
             ))}
-        </div>
+        </CardsContainer>
     </section>)
 };

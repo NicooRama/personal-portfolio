@@ -3,6 +3,7 @@ import React from 'react';
 import {Text} from "@/shared/components/Text/Text";
 import colors from "@/css/colors.module.css";
 import spacing from "@/css/spacing.module.css";
+import styles from './Presentation.module.css';
 import {profile} from "@/app/core/profile/profile";
 
 export const Presentation = () => {
@@ -14,6 +15,7 @@ export const Presentation = () => {
               className={`${colors.foregroundPrimaryDarken}
                         ${spacing.marginBottomLg}
                         ${spacing.marginTopLg}
+                        ${styles.title}
                       `}
         >
             Hi, I'm Nicolas Rama, a Developer from Argentina.

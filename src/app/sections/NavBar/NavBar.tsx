@@ -1,6 +1,9 @@
-import React from 'react';
+'use client';
+import React, {useState} from 'react';
 
 import styles from './NavBar.module.css';
+
+import {BurgerButton} from "@/app/sections/NavBar/BurgerButton/BurgerButton";
 
 export interface NavBarProps {
     "data-testid"?: string;
@@ -30,11 +33,16 @@ const sections = [
 ];
 
 export const NavBar = ({...props}: NavBarProps) => {
+    const [isMenuOpen, setIsMenuOpen] = useState(false);
+    const toggleMenu = () => {
+        setIsMenuOpen(!isMenuOpen);
+    };
+
     return (<>
         <header data-testid={"nav-bar"}
              className={styles.container}
              {...props}>
-            <div className={styles.links}>
+            <div className={`${styles.links} ${isMenuOpen ? styles.menuOpen : styles.menuClosed}`}>
                 {
                     sections.map((section) => (
                         <a className={styles.link}
@@ -47,6 +55,7 @@ export const NavBar = ({...props}: NavBarProps) => {
                     ))
                 }
             </div>
+            <BurgerButton onClick={toggleMenu} isOpen={isMenuOpen}/>
         </header>
         <div className={styles.dummy} />
     </>)

@@ -12,7 +12,7 @@
 .line {
     width: 30px;
     height: 3px;
-    background-color: white;
+    background-color: var(--color-primary-darken);
     margin: 6px 0;
     transition: 0.4s;
     transform: none;

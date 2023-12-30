@@ -7,3 +7,13 @@
 .link {
     text-decoration: underline;
 }
+
+.footer {
+    display: flex;
+    flex-direction: row;
+    place-items: center;
+    place-content: center;
+    gap: var(--spacing-sm);
+    color: var(--color-primary-dark);
+    font-size: var(--font-size-lg);
+}

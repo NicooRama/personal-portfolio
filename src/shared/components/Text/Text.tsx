@@ -30,7 +30,7 @@ export const Text = ({
             ${styles[size]}
             ${styles[weight]}
             ${styles[`text-${align}`]}
-            ${colors[color]}
+            ${colors[color as any]}
             ${styles.foregroundPrimaryNormal}
             ${className}
         `}

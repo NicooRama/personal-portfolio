@@ -8,12 +8,18 @@
     width: 100% !important;
 }
 
+.timeline > div > div {
+    box-shadow: var(--box-shadow);
+}
+
+.timeline > div > span {
+}
+
 .timelineElementContainer {
     display: flex;
     flex-direction: column;
     gap: var(--spacing-sm);
 }
-
 
 .date {
     color: black;

@@ -7,6 +7,7 @@ export const projects: Project[] = [
         description: 'This project! A personal portfolio to showcase my skills and experience.',
         skills: ['react', 'typescript', 'next', 'html', 'css'],
         repository: 'https://bitbucket.org/NicooRama/personal-portfolio',
+        show: true,
     },
     {
         id: 'poke-collection',
@@ -15,6 +16,7 @@ export const projects: Project[] = [
         skills: ['react', 'node', 'mongo', 'typescript', 'html', 'css'],
         url: 'https://poke-collection.vercel.app',
         repository: 'https://bitbucket.org/NicooRama/poke-collection',
+        show: true,
     },
     {
         id: 'ibapi',
@@ -22,6 +24,7 @@ export const projects: Project[] = [
         description: 'An API to connect and get your data from Interactive Brokers.',
         skills: ['python'],
         repository: 'https://bitbucket.org/NicooRama/ibapi',
+        show: false,
     },
     {
         id: 'kaizen-record-fitness',
@@ -29,6 +32,7 @@ export const projects: Project[] = [
         description: 'A web application to track your fitness progress.',
         skills: ['react', 'node', 'mongo', 'typescript', 'html', 'css'],
         url: 'https://kaizen-record-fitness.vercel.app',
+        show: true,
     },
     {
         id: 'nutrition-kaizen-record',
@@ -36,12 +40,14 @@ export const projects: Project[] = [
         description: 'A web application to track your nutrition progress.',
         skills: ['react', 'node', 'mongo', 'typescript', 'html', 'css'],
         url: 'https://nutrition-kaizen-record.vercel.app',
+        show: true,
     },
     {
         id: 'nutrition-kaizen-record-api',
         name: 'Nutrition Kaizen Record API',
         description: 'An API that provides the necessary data to Nutrition Kaizen Record can works.',
         skills: ['node', 'mongo', 'typescript'],
+        show: false,
     },
     {
         id: 'storage-api',
@@ -49,6 +55,7 @@ export const projects: Project[] = [
         description: 'An API to store media files, like images and videos. It is integrated with Google Drive, ImaBB, Imagur and Sirv.',
         skills: ['node', 'mongo', 'typescript'],
         repository: 'https://bitbucket.org/NicooRama/storageapi',
+        show: false,
     },
     {
         id: 'correo-argentino-monitoring',
@@ -56,6 +63,7 @@ export const projects: Project[] = [
         description: 'A web application to track your international packages from Correo Argentino.',
         skills: ['node'],
         repository: 'https://bitbucket.org/NicooRama/correo-argentino-monitoring',
+        show: false,
     },
     {
         id: 'portfolio',
@@ -65,6 +73,7 @@ export const projects: Project[] = [
         skills: ['react', 'node', 'mongo', 'typescript'],
         repository: 'https://bitbucket.org/NicooRama/portfolio',
         url: 'https://portfolio.kaizenrecord.com',
+        show: true,
     },
     {
         id:'consus-js-utils',
@@ -73,6 +82,7 @@ export const projects: Project[] = [
         skills: ['typescript'],
         repository: 'https://bitbucket.org/NicooRama/consus-js-utils',
         url: 'https://www.npmjs.com/package/@consus/js-utils',
+        show: true,
     },
     {
         id:'consus-react-ui',
@@ -81,6 +91,7 @@ export const projects: Project[] = [
         skills: ['react', 'typescript'],
         repository: 'https://bitbucket.org/NicooRama/consus-react-ui',
         url: 'https://www.npmjs.com/package/@consus/react-ui',
+        show: true,
     },
     {
         id:'consus-react-forms',
@@ -89,6 +100,7 @@ export const projects: Project[] = [
         skills: ['react', 'typescript'],
         repository: 'https://bitbucket.org/NicooRama/consus-react-forms',
         url: 'https://www.npmjs.com/package/@consus/react-forms',
+        show: true,
     },
     {
         id: 'consus-node-core',
@@ -97,5 +109,6 @@ export const projects: Project[] = [
         skills: ['node', 'typescript'],
         repository: 'https://bitbucket.org/NicooRama/consus-node-core',
         url: 'https://www.npmjs.com/package/@consus/node-core',
+        show: false,
     }
 ]

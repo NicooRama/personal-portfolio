@@ -6,7 +6,7 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'Nicolas Rama',
-  description: 'Nicolás Rama: Full Stack Developer & Frontend Pro crafting innovative web solutions with expertise in React, Typescript, Node, JS, HTML y CSS.',
+  description: 'Nicolás Rama: Full Stack Developer & Frontend Pro crafting innovative web solutions with expertise in React, Typescript, Node, JS, HTML and CSS.',
   keywords: [
     "Nicolás Rama Full Stack Developer",
     "Frontend Developer Nicolás Rama",

@@ -1,0 +1,36 @@
+.container {
+    display: none;
+    cursor: pointer;
+}
+
+@media (max-width: 768px){
+    .container {
+        display: inline-block;
+    }
+}
+
+.line {
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    margin: 6px 0;
+    transition: 0.4s;
+    transform: none;
+    transform-origin: top left;
+}
+
+.firstLineOpen {
+    transform: rotate(45deg) translate(1px, -3px);
+}
+
+.middleLineOpen {
+    opacity: 0;
+}
+
+.middleLineClosed {
+    opacity: 1;
+}
+
+.secondLineOpen {
+    transform: rotate(-45deg) translate(0px, 2px);
+}

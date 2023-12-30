@@ -12,7 +12,7 @@ const sections = [
         url: '/#about-me',
     },
     {
-        name: 'Working Experience',
+        name: 'Experience',
         url: '/#experience',
     },
     {
@@ -20,7 +20,7 @@ const sections = [
         url: '/#freelances',
     },
     {
-        name: 'My Projects',
+        name: 'Projects',
         url: '/#projects',
     },
     {
@@ -31,7 +31,7 @@ const sections = [
 
 export const NavBar = ({...props}: NavBarProps) => {
     return (<>
-        <div data-testid={"nav-bar"}
+        <header data-testid={"nav-bar"}
              className={styles.container}
              {...props}>
             <div className={styles.links}>
@@ -47,7 +47,7 @@ export const NavBar = ({...props}: NavBarProps) => {
                     ))
                 }
             </div>
-        </div>
+        </header>
         <div className={styles.dummy} />
     </>)
 };

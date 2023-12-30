@@ -18,7 +18,7 @@ export const Presentation = () => {
                         ${styles.title}
                       `}
         >
-            Hi, I'm Nicolas Rama, a Developer from Argentina.
+            {profile.presentation}
         </Text>
         <Text align={'center'}
               as={'p'}

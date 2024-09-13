@@ -15,7 +15,7 @@ export default function Home() {
                     <Presentation />
                     <Timeline />
                     <Freelances />
-                    <Projects />
+                    {/*<Projects />*/}
                     <Contact />
                 </div>
             </main>

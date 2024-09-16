@@ -14,7 +14,7 @@ export const projects: Project[] = [
         name: 'Poke Collection',
         description: 'A simple web application to track your pokemons collection.',
         skills: ['react', 'node', 'mongo', 'typescript', 'html', 'css'],
-        url: 'https://poke-collection.vercel.app',
+        url: 'https://kaizenrecord.com/poke-collection',
         repository: 'https://bitbucket.org/NicooRama/poke-collection',
         show: true,
     },
@@ -31,7 +31,7 @@ export const projects: Project[] = [
         name: 'Kaizen Record Fitness',
         description: 'A web application to track your fitness progress.',
         skills: ['react', 'node', 'mongo', 'typescript', 'html', 'css'],
-        url: 'https://kaizen-record-fitness.vercel.app',
+        url: 'https://kaizenrecord.com/fitness',
         show: true,
     },
     {
@@ -39,7 +39,7 @@ export const projects: Project[] = [
         name: 'Nutrition Kaizen Record',
         description: 'A web application to track your nutrition progress.',
         skills: ['react', 'node', 'mongo', 'typescript', 'html', 'css'],
-        url: 'https://nutrition-kaizen-record.vercel.app',
+        url: 'https://kaizenrecord.com/nutrition',
         show: true,
     },
     {

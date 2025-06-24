@@ -4,7 +4,6 @@ import {SectionTitle} from "@/app/components/SectionTitle/SectionTitle";
 import styles from './Contact.module.css';
 import {Text} from "@/shared/components/Text/Text";
 import colors from "@/css/colors.module.css";
-import spacing from "@/css/spacing.module.css";
 import {profile} from "@/app/core/profile/profile";
 import {FontAwesomeIcon} from "@fortawesome/react-fontawesome";
 import {faBitbucket, faLinkedin} from "@fortawesome/free-brands-svg-icons";
@@ -36,7 +35,7 @@ export const Contact = ({...props}: ContactProps) => {
                 <FontAwesomeIcon icon={faBitbucket} size={'1x'} title={'My Repository'}/>
             </a>
             {
-                profile.resumeLink && <a href={profile.resumeLink}>
+                profile.resumeLink && <a href={profile.resumeLink} target="_blank">
                     <FontAwesomeIcon icon={faFile} size={'1x'} title={'Resume'}/>
                 </a>
             }

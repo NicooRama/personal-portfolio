@@ -2,6 +2,20 @@ import {Job} from "@/app/core/jobs/job.interface";
 
 export const jobs: Job[] = [
     {
+        id: 'prex',
+        position: 'Sr Front-end Developer',
+        company: {
+            name: 'Prex',
+            logo: 'jobs/prex.jpg',
+        },
+        description: '',
+        type: 'full-time',
+        startDate: new Date('2024-01-01T12:00:00Z'),
+        endDate: new Date('2025-07-01T12:00:00Z'),
+        projects: [],
+        skills: ['react', 'js', 'typescript', 'next', 'html', 'css'],
+    },
+    {
         id: 'pro',
         position: 'Sr Front-end Developer',
         company: {
@@ -13,7 +27,7 @@ export const jobs: Job[] = [
             'becoming a reference within it.',
         type: 'contract',
         startDate: new Date('2023-04-01T12:00:00Z'),
-        endDate: undefined,
+        endDate: new Date('2024-01-01T12:00:00Z'),
         projects: [],
         skills: ['react', 'js', 'typescript', 'html', 'css'],
     },
@@ -71,10 +85,8 @@ export const jobs: Job[] = [
         startDate: new Date('2016-06-01T12:00:00Z'),
         endDate: new Date('2018-11-30T12:00:00Z'),
         projects: [],
-        skills: ['js', 'html', 'css'], //TODO: complete
+        skills: ['js', 'html', 'css'],
     },
-
-
     {
         id: 'summa',
         position: 'Front-end Developer',
@@ -84,8 +96,8 @@ export const jobs: Job[] = [
         },
         description: '',
         type: 'freelance',
-        startDate: new Date('2023-01-01T12:00:00Z'), //TODO: check
-        endDate: new Date('2023-01-01T12:00:00Z'), //TODO: check
+        startDate: new Date('2023-01-01T12:00:00Z'),
+        endDate: new Date('2023-01-01T12:00:00Z'),
         projects: [],
         skills: ['react', 'js', 'typescript', 'html', 'css'],
     },
@@ -98,8 +110,8 @@ export const jobs: Job[] = [
         },
         description: '',
         type: 'freelance',
-        startDate: new Date('2023-01-01T12:00:00Z'), //TODO: check
-        endDate: new Date('2023-01-01T12:00:00Z'), //TODO: check
+        startDate: new Date('2023-01-01T12:00:00Z'),
+        endDate: new Date('2023-01-01T12:00:00Z'),
         projects: [],
         skills: ['react-native', 'js', 'typescript'],
     },
@@ -112,10 +124,24 @@ export const jobs: Job[] = [
         },
         description: '',
         type: 'freelance',
-        startDate: new Date('2023-01-01T12:00:00Z'), //TODO: check
-        endDate: new Date('2023-01-01T12:00:00Z'), //TODO: check
+        startDate: new Date('2023-01-01T12:00:00Z'),
+        endDate: new Date('2023-01-01T12:00:00Z'),
         projects: [],
         skills: ['react', 'js', 'node', 'sql', 'typescript', 'html', 'css'],
     },
+    {
+        id: 'eleden',
+        position: 'Full-stack Developer',
+        company: {
+            name: 'El eden',
+            logo: 'jobs/eleden.png',
+        },
+        description: '',
+        type: 'freelance',
+        startDate: new Date('2023-01-01T12:00:00Z'),
+        endDate: new Date('2023-01-01T12:00:00Z'),
+        projects: [],
+        skills: ['react', 'js', 'node', 'mongo', 'typescript', 'html', 'css'],
+    }
 
 ]

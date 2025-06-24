@@ -40,10 +40,18 @@
 
 .x2 {
     font-size: var(--font-size-x2);
+
+    @media (max-width: 475px) {
+        font-size: var(--font-size-lg);
+    }
 }
 
 .x3 {
     font-size: var(--font-size-x3);
+
+    @media (max-width: 475px) {
+        font-size: var(--font-size-x1);
+    }
 }
 
 .bold {

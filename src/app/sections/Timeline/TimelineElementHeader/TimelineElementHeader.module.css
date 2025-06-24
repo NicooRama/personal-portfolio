@@ -14,3 +14,7 @@
     gap: var(--spacing-xxs);
     flex-direction: column;
 }
+
+.logo {
+    object-fit: contain;
+}

@@ -14,8 +14,8 @@ export interface RestSkillsBadgeProps {
 }
 
 export const RestSkillsBadge = ({skills, ...props}:RestSkillsBadgeProps) => {
-    const id = skills.map(s => s.name).join('');
-
+    const id = skills.map(s => s.name).join('').replace(/\./g, '');
+    
     return (<>
             <Card data-testid={"skill-badge"}
                   className={`${skillBadgeStyles.skillBadgeContainer} ${styles.container}`}

@@ -22,10 +22,10 @@ const sections = [
         name: 'Freelances',
         url: '/#freelances',
     },
-    {
-        name: 'Projects',
-        url: '/#projects',
-    },
+    // {
+    //     name: 'Projects',
+    //     url: '/#projects',
+    // },
     {
         name: 'Contact',
         url: '/#contact',

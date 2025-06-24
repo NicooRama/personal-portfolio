@@ -23,6 +23,8 @@ export const TimelineElementHeader = ({
         <Image src={require(`../../../../../public/${logo}`)}
                alt={title}
                width={50}
+               height={50}
+               className={styles.logo}
                {...props}
         />
         <div className={styles.headerTitle}>

@@ -50,7 +50,7 @@
     font-size: var(--font-size-x3);
 
     @media (max-width: 475px) {
-        font-size: var(--font-size-size);
+        font-size: var(--font-size-x1);
     }
 }
 
